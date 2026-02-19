@@ -1,0 +1,19 @@
+/* src/index.css */
+.editor-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.editor-table-cell {
+  border: 1px solid #777;
+  padding: 10px;
+  min-width: 50px;
+  background-color: #fafafa;
+}
+
+/* Let's make the editor look a bit nicer too */
+.editor-paragraph {
+  margin: 0 0 8px 0;
+}
